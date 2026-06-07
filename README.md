@@ -36,6 +36,9 @@
 
 - Nodejs process.env `console.log(process.env)
 
+- [Bcrypt Hash Generator](https://bcrypt-generator.com/)
+- [bcrypt wikipedia](https://en.wikipedia.org/wiki/Bcrypt)
+
 ## confusion problems
 
 - [working with dates in js](https://mongoosejs.com/docs/tutorials/dates.html) 

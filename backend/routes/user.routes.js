@@ -1,14 +1,11 @@
 const express = require("express");
+const { Signin, Signup } = require("../controllers/user.controller");
 const router = express.Router();
 
 // login
-router.post("/signin", (req, res) => {
-  res.status(201).json({ message: "Login sucesfuly" });
-});
+router.post("/signin", Signin);
 
 //
-router.post("/signup", (req, res) => {
-  res.status(201).json({ message: "sign up" });
-});
+router.post("/signup", Signup);
 
 module.exports = router;
